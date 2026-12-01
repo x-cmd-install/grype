@@ -47,22 +47,22 @@ x install grype
 
 ## 流行度
 
-- **Star**: 13,375 · **Fork**: 967 · **开放 issue**: 1,298 · **贡献者**: 165
+- **Star**: 13,383 · **Fork**: 968 · **开放 issue**: 1,300 · **贡献者**: 165
 
 ## 累计统计
 
-- **发布数**: 211 · **已合并 PR**: 2219 · **开放 PR**: 121 · **已关闭 issue**: 934 · **开放 issue**: 364 · **提交数**: 2486
+- **发布数**: 211 · **已合并 PR**: 2219 · **开放 PR**: 124 · **已关闭 issue**: 935 · **开放 issue**: 365 · **提交数**: 2486
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 5 | 27 | 30 | 6 | 25 | 28 |
-| last60d | 2026-10-01 | 8 | 92 | 53 | 11 | 44 | 87 |
-| 90d | 2026-09-01 | 9 | 134 | 61 | 16 | 54 | 134 |
-| last180d | 2026-06-03 | 16 | 225 | 81 | 49 | 69 | 227 |
-| 360d | 2025-12-05 | 30 | 447 | 105 | 90 | 119 | 445 |
-| last720d | 2024-12-10 | 60 | 963 | 115 | 224 | 178 | 966 |
+| 30d | 2026-11-01 | 5 | 27 | 33 | 6 | 27 | 28 |
+| last60d | 2026-10-02 | 8 | 86 | 56 | 9 | 45 | 87 |
+| 90d | 2026-09-02 | 9 | 133 | 64 | 16 | 56 | 134 |
+| last180d | 2026-06-04 | 15 | 224 | 84 | 47 | 71 | 227 |
+| 360d | 2025-12-06 | 30 | 446 | 108 | 90 | 121 | 445 |
+| last720d | 2024-12-11 | 60 | 960 | 118 | 224 | 179 | 963 |
 
 ## Release 资产
 
@@ -86,6 +86,21 @@ x install grype
 | [grype_0.122.1_linux_s390x.tar.gz](https://github.com/anchore/grype/releases/download/v0.122.1/grype_0.122.1_linux_s390x.tar.gz) | 30.1 MiB | `native/unknown` |
 | [grype_0.122.1_windows_amd64.zip](https://github.com/anchore/grype/releases/download/v0.122.1/grype_0.122.1_windows_amd64.zip) | 30.2 MiB | `native/win/x64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/grype) 上共有 **84** 个发行版报告此项目。**20** 个 ✅ 已是最新上游版本，**48** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `0.122.1` | ✅ latest |
+| Debian 14 | `0.122.1` | ✅ latest |
+| Homebrew | `0.122.1` | ✅ latest |
+| Fedora rawhide | `0.120.0` | ⚠️ outdated |
+| Nix unstable | `0.122.1` | ✅ latest |
+| Void | `0.109.1` | ⚠️ outdated |
+| Alpine edge | `0.122.1` | ✅ latest |
+| openSUSE Tumbleweed | `0.122.1` | ✅ latest |
+
 ## 改进这些数据
 
 grype 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `grype` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -95,4 +110,4 @@ grype 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T09:20:54Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T16:27:33Z._
