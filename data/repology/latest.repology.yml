@@ -1,16 +1,3 @@
-- repo: alpine_3_22
-  subrepo: community
-  srcname: grype
-  binname: grype-bash-completion
-  visiblename: grype-bash-completion
-  version: 0.98.0
-  origversion: 0.98.0-r4
-  status: outdated
-  summary: Bash completions for grype
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - Apache-2.0
 - repo: alpine_3_18
   subrepo: community
   srcname: grype
@@ -228,6 +215,19 @@
   origversion: 0.98.0-r4
   status: outdated
   summary: Vulnerability scanner for container images, filesystems, and SBOMs
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_22
+  subrepo: community
+  srcname: grype
+  binname: grype-bash-completion
+  visiblename: grype-bash-completion
+  version: 0.98.0
+  origversion: 0.98.0-r4
+  status: outdated
+  summary: Bash completions for grype
   maintainers:
     - michal@polanski.me
   licenses:
@@ -271,6 +271,20 @@
     - michal@polanski.me
   licenses:
     - Apache-2.0
+- repo: kali_rolling
+  subrepo: main
+  srcname: grype
+  binnames:
+    - grype
+  visiblename: grype
+  version: 0.122.1
+  origversion: 0.122.1+ds1-1
+  status: newest
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - juan.mendezr@proton.me
+  categories:
+    - devel
 - repo: alpine_3_23
   subrepo: community
   srcname: grype
@@ -766,19 +780,6 @@
     - Apache-2.0
   categories:
     - app-containers
-- repo: void_x86_64
-  subrepo: x86_64
-  srcname: grype
-  binname: grype
-  visiblename: grype
-  version: 0.109.1
-  origversion: 0.109.1_2
-  status: outdated
-  summary: Vulnerability scanner for container images and filesystems
-  maintainers:
-    - cinerea0@protonmail.com
-  licenses:
-    - Apache-2.0
 - repo: liguros_stable
   srcname: app-containers/grype
   visiblename: app-containers/grype
@@ -1005,6 +1006,19 @@
     - supra4keanu@hotmail.com
   licenses:
     - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: grype
+  visiblename: grype
+  version: 0.122.1
+  origversion: null
+  status: newest
+  summary: Vulnerability scanner for container images and filesystems
+  maintainers:
+    - mail@fabian-affolter.ch
+    - hello+nixpkgs@j-k.io
+    - supra4keanu@hotmail.com
+  licenses:
+    - Apache-2.0
 - repo: nix_unstable
   srcname: grype
   visiblename: grype
@@ -1070,3 +1084,16 @@
     - boxjake.romero@protonmail.com
   categories:
     - development
+- repo: void_x86_64
+  subrepo: x86_64
+  srcname: grype
+  binname: grype
+  visiblename: grype
+  version: 0.109.1
+  origversion: 0.109.1_2
+  status: outdated
+  summary: Vulnerability scanner for container images and filesystems
+  maintainers:
+    - cinerea0@protonmail.com
+  licenses:
+    - Apache-2.0
