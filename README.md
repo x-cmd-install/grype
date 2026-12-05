@@ -14,15 +14,15 @@ x install grype
 
 ## Code insight
 
-Total: **206,957** lines of code across **1413** files in the top 5 languages.
+Total: **216,940** lines of code across **1487** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 127,447 | 10,526 | 14,898 | 760 |
-| Json | 76,900 | 0 | 505 | 588 |
+| Go | 133,604 | 11,127 | 15,591 | 786 |
+| Json | 80,633 | 0 | 505 | 629 |
 | Sh | 1,303 | 259 | 391 | 12 |
-| Sql | 509 | 44 | 520 | 11 |
-| Yaml | 442 | 184 | 1 | 42 |
+| Sql | 560 | 48 | 572 | 12 |
+| Yaml | 484 | 209 | 1 | 48 |
 
 ## OpenSSF Scorecard
 
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.122.1` (2026-11-18)
-- **Last commit**: 2026-12-02
+- **Last commit**: 2026-12-04
 - **Assets in release**: 17
 
 ## Popularity
 
-- **Stars**: 13,400 · **Forks**: 978 · **Open issues**: 1,301 · **Contributors**: 166
+- **Stars**: 13,407 · **Forks**: 979 · **Open issues**: 1,307 · **Contributors**: 168
 
 ## Totals (cumulative)
 
-- **Releases**: 211 · **Merged PRs**: 2222 · **Open PRs**: 129 · **Closed issues**: 937 · **Open issues**: 364 · **Commits**: 2489
+- **Releases**: 211 · **Merged PRs**: 2232 · **Open PRs**: 126 · **Closed issues**: 938 · **Open issues**: 369 · **Commits**: 2499
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 4 | 28 | 35 | 7 | 25 | 31 |
-| last60d | 2026-10-05 | 7 | 88 | 59 | 10 | 45 | 90 |
-| 90d | 2026-09-05 | 9 | 132 | 66 | 17 | 56 | 137 |
-| last180d | 2026-06-07 | 14 | 226 | 89 | 48 | 70 | 230 |
-| 360d | 2025-12-09 | 30 | 446 | 113 | 90 | 120 | 448 |
-| last720d | 2024-12-14 | 59 | 955 | 123 | 224 | 176 | 955 |
+| 30d | 2026-11-05 | 4 | 37 | 34 | 8 | 29 | 41 |
+| last60d | 2026-10-06 | 7 | 97 | 58 | 11 | 50 | 100 |
+| 90d | 2026-09-06 | 9 | 142 | 64 | 18 | 61 | 147 |
+| last180d | 2026-06-08 | 14 | 235 | 87 | 49 | 75 | 240 |
+| 360d | 2025-12-10 | 29 | 453 | 110 | 91 | 125 | 458 |
+| last720d | 2024-12-15 | 59 | 965 | 120 | 225 | 181 | 965 |
 
 ## Release assets
 
@@ -86,21 +86,6 @@ Lowest-scoring checks:
 | [grype_0.122.1_linux_s390x.tar.gz](https://github.com/anchore/grype/releases/download/v0.122.1/grype_0.122.1_linux_s390x.tar.gz) | 30.1 MiB | `native/unknown` |
 | [grype_0.122.1_windows_amd64.zip](https://github.com/anchore/grype/releases/download/v0.122.1/grype_0.122.1_windows_amd64.zip) | 30.2 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **86** distros on [repology.org](https://repology.org/project/grype). **22** are ✅ on the latest upstream release, **48** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `0.122.1` | ✅ latest |
-| Debian 14 | `0.122.1` | ✅ latest |
-| Homebrew | `0.122.1` | ✅ latest |
-| Fedora rawhide | `0.120.0` | ⚠️ outdated |
-| Nix unstable | `0.122.1` | ✅ latest |
-| Void | `0.109.1` | ⚠️ outdated |
-| Alpine edge | `0.122.1` | ✅ latest |
-| openSUSE Tumbleweed | `0.122.1` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for grype lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `grype` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -110,4 +95,4 @@ Install metadata for grype lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T01:34:44Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:13:54Z._
