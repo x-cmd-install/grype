@@ -14,11 +14,11 @@ x install grype
 
 ## Code insight
 
-Total: **217,561** lines of code across **1493** files in the top 5 languages.
+Total: **217,832** lines of code across **1493** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 134,052 | 11,167 | 15,618 | 787 |
+| Go | 134,323 | 11,183 | 15,641 | 787 |
 | Json | 80,806 | 0 | 505 | 634 |
 | Sh | 1,303 | 259 | 391 | 12 |
 | Sql | 560 | 48 | 572 | 12 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.122.1` (2026-11-18)
-- **Last commit**: 2026-12-09
+- **Last commit**: 2026-12-11
 - **Assets in release**: 17
 
 ## Popularity
 
-- **Stars**: 13,443 · **Forks**: 992 · **Open issues**: 1,310 · **Contributors**: 171
+- **Stars**: 13,447 · **Forks**: 992 · **Open issues**: 1,311 · **Contributors**: 172
 
 ## Totals (cumulative)
 
-- **Releases**: 211 · **Merged PRs**: 2238 · **Open PRs**: 130 · **Closed issues**: 942 · **Open issues**: 368 · **Commits**: 2505
+- **Releases**: 211 · **Merged PRs**: 2243 · **Open PRs**: 127 · **Closed issues**: 943 · **Open issues**: 368 · **Commits**: 2510
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 2 | 32 | 36 | 9 | 25 | 39 |
-| last60d | 2026-10-11 | 6 | 91 | 57 | 12 | 51 | 96 |
-| 90d | 2026-09-11 | 9 | 139 | 67 | 19 | 61 | 145 |
-| last180d | 2026-06-13 | 14 | 238 | 91 | 51 | 75 | 242 |
-| 360d | 2025-12-15 | 29 | 453 | 114 | 93 | 121 | 454 |
-| last720d | 2024-12-20 | 59 | 963 | 124 | 226 | 176 | 965 |
+| 30d | 2026-11-11 | 2 | 36 | 34 | 9 | 23 | 44 |
+| last60d | 2026-10-12 | 6 | 93 | 53 | 13 | 50 | 101 |
+| 90d | 2026-09-12 | 9 | 144 | 63 | 20 | 61 | 150 |
+| last180d | 2026-06-14 | 14 | 243 | 88 | 52 | 75 | 247 |
+| 360d | 2025-12-16 | 29 | 457 | 111 | 94 | 121 | 459 |
+| last720d | 2024-12-21 | 59 | 968 | 121 | 227 | 176 | 970 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for grype lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T16:25:54Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T16:10:15Z._
