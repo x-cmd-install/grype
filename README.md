@@ -14,15 +14,15 @@ x install grype
 
 ## Code insight
 
-Total: **217,832** lines of code across **1493** files in the top 5 languages.
+Total: **213,227** lines of code across **1419** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 134,323 | 11,183 | 15,641 | 787 |
-| Json | 80,806 | 0 | 505 | 634 |
+| Go | 132,783 | 10,659 | 15,478 | 774 |
+| Json | 77,797 | 0 | 505 | 579 |
 | Sh | 1,303 | 259 | 391 | 12 |
 | Sql | 560 | 48 | 572 | 12 |
-| Yaml | 484 | 209 | 1 | 48 |
+| Yaml | 428 | 209 | 1 | 42 |
 
 ## OpenSSF Scorecard
 
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 13,447 · **Forks**: 992 · **Open issues**: 1,311 · **Contributors**: 172
+- **Stars**: 13,450 · **Forks**: 991 · **Open issues**: 1,311 · **Contributors**: 172
 
 ## Totals (cumulative)
 
-- **Releases**: 211 · **Merged PRs**: 2243 · **Open PRs**: 127 · **Closed issues**: 943 · **Open issues**: 368 · **Commits**: 2510
+- **Releases**: 211 · **Merged PRs**: 2245 · **Open PRs**: 124 · **Closed issues**: 944 · **Open issues**: 367 · **Commits**: 2512
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 2 | 36 | 34 | 9 | 23 | 44 |
-| last60d | 2026-10-12 | 6 | 93 | 53 | 13 | 50 | 101 |
-| 90d | 2026-09-12 | 9 | 144 | 63 | 20 | 61 | 150 |
-| last180d | 2026-06-14 | 14 | 243 | 88 | 52 | 75 | 247 |
-| 360d | 2025-12-16 | 29 | 457 | 111 | 94 | 121 | 459 |
-| last720d | 2024-12-21 | 59 | 968 | 121 | 227 | 176 | 970 |
+| 30d | 2026-11-12 | 2 | 38 | 33 | 9 | 23 | 46 |
+| last60d | 2026-10-13 | 6 | 94 | 51 | 12 | 48 | 103 |
+| 90d | 2026-09-13 | 9 | 146 | 59 | 20 | 61 | 152 |
+| last180d | 2026-06-15 | 14 | 244 | 85 | 51 | 75 | 249 |
+| 360d | 2025-12-17 | 29 | 458 | 108 | 94 | 121 | 461 |
+| last720d | 2024-12-22 | 59 | 970 | 118 | 227 | 176 | 972 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for grype lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T16:10:15Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:39:00Z._
