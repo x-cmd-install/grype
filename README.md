@@ -14,11 +14,11 @@ x install grype
 
 ## Code insight
 
-Total: **213,227** lines of code across **1419** files in the top 5 languages.
+Total: **213,258** lines of code across **1419** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 132,783 | 10,659 | 15,478 | 774 |
+| Go | 132,814 | 10,660 | 15,476 | 774 |
 | Json | 77,797 | 0 | 505 | 579 |
 | Sh | 1,303 | 259 | 391 | 12 |
 | Sql | 560 | 48 | 572 | 12 |
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 13,453 · **Forks**: 991 · **Open issues**: 1,311 · **Contributors**: 172
+- **Stars**: 13,459 · **Forks**: 991 · **Open issues**: 1,311 · **Contributors**: 172
 
 ## Totals (cumulative)
 
-- **Releases**: 211 · **Merged PRs**: 2245 · **Open PRs**: 124 · **Closed issues**: 944 · **Open issues**: 367 · **Commits**: 2512
+- **Releases**: 211 · **Merged PRs**: 2245 · **Open PRs**: 125 · **Closed issues**: 944 · **Open issues**: 367 · **Commits**: 2512
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 2 | 33 | 33 | 8 | 22 | 34 |
-| last60d | 2026-10-14 | 6 | 94 | 51 | 12 | 48 | 92 |
-| 90d | 2026-09-14 | 9 | 146 | 59 | 20 | 61 | 142 |
-| last180d | 2026-06-16 | 14 | 244 | 85 | 51 | 73 | 240 |
-| 360d | 2025-12-18 | 29 | 456 | 108 | 94 | 120 | 455 |
-| last720d | 2024-12-23 | 59 | 966 | 118 | 227 | 176 | 972 |
+| 30d | 2026-11-14 | 2 | 32 | 33 | 8 | 22 | 34 |
+| last60d | 2026-10-15 | 6 | 93 | 51 | 12 | 48 | 92 |
+| 90d | 2026-09-15 | 9 | 146 | 60 | 19 | 61 | 142 |
+| last180d | 2026-06-17 | 14 | 242 | 86 | 48 | 72 | 240 |
+| 360d | 2025-12-19 | 29 | 454 | 108 | 94 | 119 | 455 |
+| last720d | 2024-12-24 | 59 | 966 | 119 | 227 | 176 | 968 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for grype lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:28:18Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T14:51:35Z._
