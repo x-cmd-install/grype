@@ -14,7 +14,7 @@ x install grype
 
 ## 代码洞察
 
-合计: **213,451** 行代码（覆盖前 5 种语言、共 **1420** 个文件）。
+合计: **213,437** 行代码（覆盖前 5 种语言、共 **1420** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
@@ -41,50 +41,50 @@ x install grype
 
 ## 发布
 
-- **最新版本**: `v0.122.1` (2026-11-18)
-- **最近提交**: 2026-12-15
+- **最新版本**: `v0.124.0` (2026-12-17)
+- **最近提交**: 2026-12-16
 - **Release 含资产**: 17 个
 
 ## 流行度
 
-- **Star**: 13,474 · **Fork**: 995 · **开放 issue**: 1,318 · **贡献者**: 173
+- **Star**: 13,488 · **Fork**: 999 · **开放 issue**: 1,321 · **贡献者**: 173
 
 ## 累计统计
 
-- **发布数**: 211 · **已合并 PR**: 2249 · **开放 PR**: 129 · **已关闭 issue**: 946 · **开放 issue**: 372 · **提交数**: 2516
+- **发布数**: 212 · **已合并 PR**: 2252 · **开放 PR**: 131 · **已关闭 issue**: 947 · **开放 issue**: 374 · **提交数**: 2519
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 2 | 33 | 37 | 8 | 28 | 38 |
-| last60d | 2026-10-17 | 6 | 90 | 56 | 13 | 54 | 96 |
-| 90d | 2026-09-17 | 9 | 149 | 65 | 20 | 67 | 146 |
-| last180d | 2026-06-19 | 14 | 244 | 90 | 48 | 77 | 244 |
-| 360d | 2025-12-21 | 29 | 458 | 112 | 96 | 124 | 459 |
-| last720d | 2024-12-26 | 59 | 970 | 123 | 229 | 181 | 972 |
+| 30d | 2026-11-18 | 2 | 34 | 38 | 7 | 29 | 41 |
+| last60d | 2026-10-19 | 7 | 86 | 58 | 14 | 55 | 99 |
+| 90d | 2026-09-19 | 9 | 144 | 67 | 21 | 69 | 149 |
+| last180d | 2026-06-21 | 15 | 247 | 92 | 49 | 79 | 247 |
+| 360d | 2025-12-23 | 29 | 459 | 114 | 96 | 126 | 462 |
+| last720d | 2024-12-28 | 60 | 971 | 125 | 230 | 183 | 975 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [grype_0.122.1_checksums.txt](https://github.com/anchore/grype/releases/download/v0.122.1/grype_0.122.1_checksums.txt) | 1.4 KiB | `other` |
-| [grype_0.122.1_checksums.txt.sigstore.json](https://github.com/anchore/grype/releases/download/v0.122.1/grype_0.122.1_checksums.txt.sigstore.json) | 10.0 KiB | `other` |
-| [grype_0.122.1_darwin_amd64.tar.gz](https://github.com/anchore/grype/releases/download/v0.122.1/grype_0.122.1_darwin_amd64.tar.gz) | 30.8 MiB | `native/darwin/x64` |
-| [grype_0.122.1_darwin_arm64.tar.gz](https://github.com/anchore/grype/releases/download/v0.122.1/grype_0.122.1_darwin_arm64.tar.gz) | 28.1 MiB | `native/darwin/arm64` |
-| [grype_0.122.1_linux_amd64.deb](https://github.com/anchore/grype/releases/download/v0.122.1/grype_0.122.1_linux_amd64.deb) | 31.2 MiB | `native/linux/x64` |
-| [grype_0.122.1_linux_amd64.rpm](https://github.com/anchore/grype/releases/download/v0.122.1/grype_0.122.1_linux_amd64.rpm) | 31.1 MiB | `native/linux/x64` |
-| [grype_0.122.1_linux_amd64.tar.gz](https://github.com/anchore/grype/releases/download/v0.122.1/grype_0.122.1_linux_amd64.tar.gz) | 31.2 MiB | `native/linux/x64` |
-| [grype_0.122.1_linux_arm64.deb](https://github.com/anchore/grype/releases/download/v0.122.1/grype_0.122.1_linux_arm64.deb) | 28.4 MiB | `native/linux/arm64` |
-| [grype_0.122.1_linux_arm64.rpm](https://github.com/anchore/grype/releases/download/v0.122.1/grype_0.122.1_linux_arm64.rpm) | 28.3 MiB | `native/linux/arm64` |
-| [grype_0.122.1_linux_arm64.tar.gz](https://github.com/anchore/grype/releases/download/v0.122.1/grype_0.122.1_linux_arm64.tar.gz) | 28.4 MiB | `native/linux/arm64` |
-| [grype_0.122.1_linux_ppc64le.deb](https://github.com/anchore/grype/releases/download/v0.122.1/grype_0.122.1_linux_ppc64le.deb) | 28.5 MiB | `other` |
-| [grype_0.122.1_linux_ppc64le.rpm](https://github.com/anchore/grype/releases/download/v0.122.1/grype_0.122.1_linux_ppc64le.rpm) | 28.3 MiB | `other` |
-| [grype_0.122.1_linux_ppc64le.tar.gz](https://github.com/anchore/grype/releases/download/v0.122.1/grype_0.122.1_linux_ppc64le.tar.gz) | 28.5 MiB | `native/unknown` |
-| [grype_0.122.1_linux_s390x.deb](https://github.com/anchore/grype/releases/download/v0.122.1/grype_0.122.1_linux_s390x.deb) | 30.1 MiB | `runtime/deb/s390x` |
-| [grype_0.122.1_linux_s390x.rpm](https://github.com/anchore/grype/releases/download/v0.122.1/grype_0.122.1_linux_s390x.rpm) | 30.0 MiB | `other` |
-| [grype_0.122.1_linux_s390x.tar.gz](https://github.com/anchore/grype/releases/download/v0.122.1/grype_0.122.1_linux_s390x.tar.gz) | 30.1 MiB | `native/unknown` |
-| [grype_0.122.1_windows_amd64.zip](https://github.com/anchore/grype/releases/download/v0.122.1/grype_0.122.1_windows_amd64.zip) | 30.2 MiB | `native/win/x64` |
+| [grype_0.124.0_checksums.txt](https://github.com/anchore/grype/releases/download/v0.124.0/grype_0.124.0_checksums.txt) | 1.4 KiB | `other` |
+| [grype_0.124.0_checksums.txt.sigstore.json](https://github.com/anchore/grype/releases/download/v0.124.0/grype_0.124.0_checksums.txt.sigstore.json) | 9.7 KiB | `other` |
+| [grype_0.124.0_darwin_amd64.tar.gz](https://github.com/anchore/grype/releases/download/v0.124.0/grype_0.124.0_darwin_amd64.tar.gz) | 31.2 MiB | `native/darwin/x64` |
+| [grype_0.124.0_darwin_arm64.tar.gz](https://github.com/anchore/grype/releases/download/v0.124.0/grype_0.124.0_darwin_arm64.tar.gz) | 28.4 MiB | `native/darwin/arm64` |
+| [grype_0.124.0_linux_amd64.deb](https://github.com/anchore/grype/releases/download/v0.124.0/grype_0.124.0_linux_amd64.deb) | 31.6 MiB | `native/linux/x64` |
+| [grype_0.124.0_linux_amd64.rpm](https://github.com/anchore/grype/releases/download/v0.124.0/grype_0.124.0_linux_amd64.rpm) | 31.5 MiB | `native/linux/x64` |
+| [grype_0.124.0_linux_amd64.tar.gz](https://github.com/anchore/grype/releases/download/v0.124.0/grype_0.124.0_linux_amd64.tar.gz) | 31.6 MiB | `native/linux/x64` |
+| [grype_0.124.0_linux_arm64.deb](https://github.com/anchore/grype/releases/download/v0.124.0/grype_0.124.0_linux_arm64.deb) | 28.7 MiB | `native/linux/arm64` |
+| [grype_0.124.0_linux_arm64.rpm](https://github.com/anchore/grype/releases/download/v0.124.0/grype_0.124.0_linux_arm64.rpm) | 28.5 MiB | `native/linux/arm64` |
+| [grype_0.124.0_linux_arm64.tar.gz](https://github.com/anchore/grype/releases/download/v0.124.0/grype_0.124.0_linux_arm64.tar.gz) | 28.7 MiB | `native/linux/arm64` |
+| [grype_0.124.0_linux_ppc64le.deb](https://github.com/anchore/grype/releases/download/v0.124.0/grype_0.124.0_linux_ppc64le.deb) | 28.7 MiB | `other` |
+| [grype_0.124.0_linux_ppc64le.rpm](https://github.com/anchore/grype/releases/download/v0.124.0/grype_0.124.0_linux_ppc64le.rpm) | 28.6 MiB | `other` |
+| [grype_0.124.0_linux_ppc64le.tar.gz](https://github.com/anchore/grype/releases/download/v0.124.0/grype_0.124.0_linux_ppc64le.tar.gz) | 28.7 MiB | `native/unknown` |
+| [grype_0.124.0_linux_s390x.deb](https://github.com/anchore/grype/releases/download/v0.124.0/grype_0.124.0_linux_s390x.deb) | 30.4 MiB | `runtime/deb/s390x` |
+| [grype_0.124.0_linux_s390x.rpm](https://github.com/anchore/grype/releases/download/v0.124.0/grype_0.124.0_linux_s390x.rpm) | 30.3 MiB | `other` |
+| [grype_0.124.0_linux_s390x.tar.gz](https://github.com/anchore/grype/releases/download/v0.124.0/grype_0.124.0_linux_s390x.tar.gz) | 30.4 MiB | `native/unknown` |
+| [grype_0.124.0_windows_amd64.zip](https://github.com/anchore/grype/releases/download/v0.124.0/grype_0.124.0_windows_amd64.zip) | 30.5 MiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -95,4 +95,4 @@ grype 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261216.yml` · 2026-12-16T15:24:22Z._
+_数据快照: `data/card/261218.yml` · 2026-12-18T05:57:46Z._
