@@ -14,11 +14,11 @@ x install grype
 
 ## Code insight
 
-Total: **213,437** lines of code across **1420** files in the top 5 languages.
+Total: **213,459** lines of code across **1420** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 132,925 | 10,680 | 15,494 | 774 |
+| Go | 132,947 | 10,681 | 15,494 | 774 |
 | Json | 77,879 | 0 | 505 | 580 |
 | Sh | 1,303 | 259 | 391 | 12 |
 | Sql | 560 | 48 | 572 | 12 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.124.0` (2026-12-17)
-- **Last commit**: 2026-12-16
+- **Last commit**: 2026-12-18
 - **Assets in release**: 17
 
 ## Popularity
 
-- **Stars**: 13,488 · **Forks**: 999 · **Open issues**: 1,321 · **Contributors**: 173
+- **Stars**: 13,492 · **Forks**: 1,000 · **Open issues**: 1,326 · **Contributors**: 174
 
 ## Totals (cumulative)
 
-- **Releases**: 212 · **Merged PRs**: 2252 · **Open PRs**: 131 · **Closed issues**: 947 · **Open issues**: 374 · **Commits**: 2519
+- **Releases**: 212 · **Merged PRs**: 2258 · **Open PRs**: 132 · **Closed issues**: 948 · **Open issues**: 378 · **Commits**: 2525
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 2 | 34 | 38 | 7 | 29 | 41 |
-| last60d | 2026-10-19 | 7 | 86 | 58 | 14 | 55 | 99 |
-| 90d | 2026-09-19 | 9 | 144 | 67 | 21 | 69 | 149 |
-| last180d | 2026-06-21 | 15 | 247 | 92 | 49 | 79 | 247 |
-| 360d | 2025-12-23 | 29 | 459 | 114 | 96 | 126 | 462 |
-| last720d | 2024-12-28 | 60 | 971 | 125 | 230 | 183 | 975 |
+| 30d | 2026-11-19 | 1 | 40 | 38 | 7 | 33 | 47 |
+| last60d | 2026-10-20 | 6 | 90 | 57 | 14 | 57 | 105 |
+| 90d | 2026-09-20 | 9 | 150 | 68 | 22 | 73 | 155 |
+| last180d | 2026-06-22 | 15 | 248 | 93 | 48 | 83 | 253 |
+| 360d | 2025-12-24 | 29 | 465 | 115 | 96 | 130 | 468 |
+| last720d | 2024-12-29 | 60 | 976 | 126 | 231 | 187 | 981 |
 
 ## Release assets
 
@@ -86,6 +86,21 @@ Lowest-scoring checks:
 | [grype_0.124.0_linux_s390x.tar.gz](https://github.com/anchore/grype/releases/download/v0.124.0/grype_0.124.0_linux_s390x.tar.gz) | 30.4 MiB | `native/unknown` |
 | [grype_0.124.0_windows_amd64.zip](https://github.com/anchore/grype/releases/download/v0.124.0/grype_0.124.0_windows_amd64.zip) | 30.5 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **91** distros on [repology.org](https://repology.org/project/grype). **6** are ✅ on the latest upstream release, **69** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.122.1` | ⚠️ outdated |
+| Debian 14 | `0.122.1` | ⚠️ outdated |
+| Homebrew | `0.124.0` | ✅ latest |
+| Fedora rawhide | `0.120.0` | ⚠️ outdated |
+| Nix unstable | `0.122.1` | ⚠️ outdated |
+| Void | `0.109.1` | ⚠️ outdated |
+| Alpine edge | `0.122.1` | ⚠️ outdated |
+| openSUSE Tumbleweed | `0.122.1` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for grype lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `grype` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -95,4 +110,4 @@ Install metadata for grype lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:57:45Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:42:45Z._
