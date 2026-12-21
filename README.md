@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 13,497 · **Forks**: 1,004 · **Open issues**: 1,326 · **Contributors**: 174
+- **Stars**: 13,503 · **Forks**: 1,005 · **Open issues**: 1,326 · **Contributors**: 174
 
 ## Totals (cumulative)
 
-- **Releases**: 212 · **Merged PRs**: 2258 · **Open PRs**: 138 · **Closed issues**: 948 · **Open issues**: 378 · **Commits**: 2525
+- **Releases**: 212 · **Merged PRs**: 2258 · **Open PRs**: 139 · **Closed issues**: 948 · **Open issues**: 378 · **Commits**: 2525
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 1 | 36 | 43 | 7 | 33 | 47 |
-| last60d | 2026-10-21 | 6 | 89 | 62 | 14 | 57 | 105 |
-| 90d | 2026-09-21 | 9 | 148 | 74 | 22 | 72 | 155 |
-| last180d | 2026-06-23 | 15 | 247 | 98 | 48 | 83 | 253 |
-| 360d | 2025-12-25 | 29 | 464 | 121 | 96 | 130 | 468 |
-| last720d | 2024-12-30 | 60 | 976 | 132 | 231 | 187 | 981 |
+| 30d | 2026-11-21 | 1 | 36 | 44 | 7 | 32 | 42 |
+| last60d | 2026-10-22 | 6 | 89 | 63 | 14 | 56 | 86 |
+| 90d | 2026-09-22 | 9 | 147 | 75 | 22 | 72 | 147 |
+| last180d | 2026-06-24 | 15 | 246 | 99 | 47 | 82 | 247 |
+| 360d | 2025-12-26 | 29 | 464 | 122 | 96 | 130 | 467 |
+| last720d | 2024-12-31 | 60 | 976 | 133 | 231 | 187 | 981 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for grype lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:29:06Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:00:50Z._
