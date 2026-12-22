@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1468,
       "digest": "sha256:42cbbc26798703a3281e72cf008336b01cbcd6c1f1f3884595e1ebe8f6ab6c38",
-      "download_count": 44515,
+      "download_count": 63136,
       "created_at": "2026-12-17T13:51:47Z",
       "updated_at": "2026-12-17T13:51:47Z",
       "browser_download_url": "https://github.com/anchore/grype/releases/download/v0.124.0/grype_0.124.0_checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 9960,
       "digest": "sha256:1a7463df36a1115859c0764a18b9fd55c6db0b3ec13a71313a9abd452237d427",
-      "download_count": 2788,
+      "download_count": 4433,
       "created_at": "2026-12-17T13:51:47Z",
       "updated_at": "2026-12-17T13:51:47Z",
       "browser_download_url": "https://github.com/anchore/grype/releases/download/v0.124.0/grype_0.124.0_checksums.txt.sigstore.json"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 32688503,
       "digest": "sha256:99d9e657523dd7299c7ec382ce1ee42749bbd8a1dce9f04dc4fcd4d35b83422e",
-      "download_count": 305,
+      "download_count": 387,
       "created_at": "2026-12-17T13:51:40Z",
       "updated_at": "2026-12-17T13:51:44Z",
       "browser_download_url": "https://github.com/anchore/grype/releases/download/v0.124.0/grype_0.124.0_darwin_amd64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 29789326,
       "digest": "sha256:0b7a3ebc5060c8b5d45c3f888c8d51c7d07b722326618c4bd3b1cfcffc5ed2e8",
-      "download_count": 1892,
+      "download_count": 2361,
       "created_at": "2026-12-17T13:51:40Z",
       "updated_at": "2026-12-17T13:51:41Z",
       "browser_download_url": "https://github.com/anchore/grype/releases/download/v0.124.0/grype_0.124.0_darwin_arm64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 33103378,
       "digest": "sha256:a14ce619a68fc75982b570516d111db5e330274607fc1712da9b36b8805bdba4",
-      "download_count": 336,
+      "download_count": 420,
       "created_at": "2026-12-17T13:51:45Z",
       "updated_at": "2026-12-17T13:51:47Z",
       "browser_download_url": "https://github.com/anchore/grype/releases/download/v0.124.0/grype_0.124.0_linux_amd64.deb"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 33016372,
       "digest": "sha256:174e9d54ca99e510dcef48cd204d6aad70b734744988f415104f216077ec9ac0",
-      "download_count": 167,
+      "download_count": 210,
       "created_at": "2026-12-17T13:51:43Z",
       "updated_at": "2026-12-17T13:51:45Z",
       "browser_download_url": "https://github.com/anchore/grype/releases/download/v0.124.0/grype_0.124.0_linux_amd64.rpm"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 33110825,
       "digest": "sha256:eac3d7bfde660dcf286c32da3e470e1dd957fe5fe31bf4b32967587b35fb28fe",
-      "download_count": 47869,
+      "download_count": 68732,
       "created_at": "2026-12-17T13:51:38Z",
       "updated_at": "2026-12-17T13:51:39Z",
       "browser_download_url": "https://github.com/anchore/grype/releases/download/v0.124.0/grype_0.124.0_linux_amd64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 30093558,
       "digest": "sha256:766a85636ca37dc2bf9e357f8d39b11eddb169d026761a7dd57286f12555e463",
-      "download_count": 76,
+      "download_count": 91,
       "created_at": "2026-12-17T13:51:44Z",
       "updated_at": "2026-12-17T13:51:46Z",
       "browser_download_url": "https://github.com/anchore/grype/releases/download/v0.124.0/grype_0.124.0_linux_arm64.deb"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 29920574,
       "digest": "sha256:2dfeaa0e8bfbbec3bf13ce93698ad3682e1cc2ec89a1dff0b1b6580882b98622",
-      "download_count": 61,
+      "download_count": 68,
       "created_at": "2026-12-17T13:51:43Z",
       "updated_at": "2026-12-17T13:51:44Z",
       "browser_download_url": "https://github.com/anchore/grype/releases/download/v0.124.0/grype_0.124.0_linux_arm64.rpm"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 30097764,
       "digest": "sha256:aa47fcf12b17facbb55c7d620ce2eb819e2bc4a2fd3f1b5a67c416532cb5f145",
-      "download_count": 5341,
+      "download_count": 7058,
       "created_at": "2026-12-17T13:51:38Z",
       "updated_at": "2026-12-17T13:51:40Z",
       "browser_download_url": "https://github.com/anchore/grype/releases/download/v0.124.0/grype_0.124.0_linux_arm64.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 30125590,
       "digest": "sha256:3e25df29fcc87751ec220473d31b5ca966e6d5b7d483ba001c18f80468f66441",
-      "download_count": 15,
+      "download_count": 16,
       "created_at": "2026-12-17T13:51:45Z",
       "updated_at": "2026-12-17T13:51:46Z",
       "browser_download_url": "https://github.com/anchore/grype/releases/download/v0.124.0/grype_0.124.0_linux_ppc64le.deb"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 29961092,
       "digest": "sha256:ace43658d2db38a53fc3bc978eb069f2d465ef60dc87aed5c5a9d34e2b215781",
-      "download_count": 16,
+      "download_count": 17,
       "created_at": "2026-12-17T13:51:42Z",
       "updated_at": "2026-12-17T13:51:44Z",
       "browser_download_url": "https://github.com/anchore/grype/releases/download/v0.124.0/grype_0.124.0_linux_ppc64le.rpm"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 30140537,
       "digest": "sha256:1401a1fb11f6088cfd2d18ea01ce1346d60d98b14d36abcf24fee2db00387661",
-      "download_count": 34,
+      "download_count": 44,
       "created_at": "2026-12-17T13:51:38Z",
       "updated_at": "2026-12-17T13:51:39Z",
       "browser_download_url": "https://github.com/anchore/grype/releases/download/v0.124.0/grype_0.124.0_linux_ppc64le.tar.gz"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 31908634,
       "digest": "sha256:ccb01aca7a52a872f3ae0eb9ad794d1c9cf153dd1db7128e32a5feee77a6896c",
-      "download_count": 15,
+      "download_count": 16,
       "created_at": "2026-12-17T13:51:45Z",
       "updated_at": "2026-12-17T13:51:47Z",
       "browser_download_url": "https://github.com/anchore/grype/releases/download/v0.124.0/grype_0.124.0_linux_s390x.deb"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 31809225,
       "digest": "sha256:cf911494f19df1f097396b0285ce9e707c87e1f245bd3397a7660f30212f02b2",
-      "download_count": 16,
+      "download_count": 17,
       "created_at": "2026-12-17T13:51:41Z",
       "updated_at": "2026-12-17T13:51:42Z",
       "browser_download_url": "https://github.com/anchore/grype/releases/download/v0.124.0/grype_0.124.0_linux_s390x.rpm"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 31914586,
       "digest": "sha256:11390b41763ab5366a490641dfeacaa407b16651293798b8c0838b66b06d1119",
-      "download_count": 22,
+      "download_count": 26,
       "created_at": "2026-12-17T13:51:38Z",
       "updated_at": "2026-12-17T13:51:40Z",
       "browser_download_url": "https://github.com/anchore/grype/releases/download/v0.124.0/grype_0.124.0_linux_s390x.tar.gz"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 32012927,
       "digest": "sha256:e9d699622f579ee1b0d59b2bac2a1acdde839a47f7fe38226310c694c278bcbb",
-      "download_count": 2430,
+      "download_count": 3237,
       "created_at": "2026-12-17T13:51:40Z",
       "updated_at": "2026-12-17T13:51:42Z",
       "browser_download_url": "https://github.com/anchore/grype/releases/download/v0.124.0/grype_0.124.0_windows_amd64.zip"
