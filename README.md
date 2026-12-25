@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.124.0` (2026-12-17)
-- **Last commit**: 2026-12-18
+- **Last commit**: 2026-12-24
 - **Assets in release**: 17
 
 ## Popularity
 
-- **Stars**: 13,531 · **Forks**: 1,010 · **Open issues**: 1,331 · **Contributors**: 173
+- **Stars**: 13,537 · **Forks**: 1,010 · **Open issues**: 1,331 · **Contributors**: 173
 
 ## Totals (cumulative)
 
-- **Releases**: 212 · **Merged PRs**: 2258 · **Open PRs**: 140 · **Closed issues**: 948 · **Open issues**: 383 · **Commits**: 2525
+- **Releases**: 212 · **Merged PRs**: 2259 · **Open PRs**: 141 · **Closed issues**: 948 · **Open issues**: 383 · **Commits**: 2526
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 1 | 36 | 45 | 7 | 36 | 42 |
-| last60d | 2026-10-25 | 6 | 79 | 62 | 14 | 58 | 86 |
-| 90d | 2026-09-25 | 9 | 136 | 74 | 21 | 73 | 147 |
-| last180d | 2026-06-27 | 14 | 242 | 99 | 47 | 87 | 247 |
-| 360d | 2025-12-29 | 29 | 464 | 123 | 95 | 135 | 467 |
-| last720d | 2025-01-03 | 60 | 973 | 134 | 229 | 191 | 977 |
+| 30d | 2026-11-25 | 1 | 35 | 43 | 6 | 32 | 43 |
+| last60d | 2026-10-26 | 6 | 77 | 63 | 14 | 58 | 87 |
+| 90d | 2026-09-26 | 9 | 137 | 74 | 21 | 73 | 148 |
+| last180d | 2026-06-28 | 14 | 243 | 100 | 47 | 87 | 248 |
+| 360d | 2025-12-30 | 29 | 463 | 124 | 95 | 135 | 468 |
+| last720d | 2025-01-04 | 60 | 973 | 135 | 229 | 191 | 977 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for grype lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:35:42Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T06:42:54Z._
