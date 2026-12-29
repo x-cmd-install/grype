@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 13,556 · **Forks**: 1,022 · **Open issues**: 1,336 · **Contributors**: 173
+- **Stars**: 13,564 · **Forks**: 1,023 · **Open issues**: 1,337 · **Contributors**: 173
 
 ## Totals (cumulative)
 
-- **Releases**: 212 · **Merged PRs**: 2267 · **Open PRs**: 153 · **Closed issues**: 948 · **Open issues**: 388 · **Commits**: 2534
+- **Releases**: 212 · **Merged PRs**: 2267 · **Open PRs**: 154 · **Closed issues**: 948 · **Open issues**: 389 · **Commits**: 2534
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 1 | 39 | 53 | 6 | 33 | 45 |
-| last60d | 2026-10-29 | 6 | 77 | 74 | 14 | 61 | 78 |
-| 90d | 2026-09-29 | 9 | 142 | 86 | 20 | 76 | 140 |
-| last180d | 2026-07-01 | 14 | 249 | 112 | 42 | 92 | 244 |
-| 360d | 2026-01-02 | 29 | 468 | 136 | 95 | 139 | 471 |
-| last720d | 2025-01-07 | 60 | 979 | 147 | 229 | 196 | 983 |
+| 30d | 2026-11-29 | 1 | 39 | 54 | 6 | 34 | 45 |
+| last60d | 2026-10-30 | 6 | 69 | 73 | 14 | 57 | 78 |
+| 90d | 2026-09-30 | 9 | 141 | 87 | 19 | 77 | 140 |
+| last180d | 2026-07-02 | 14 | 247 | 113 | 41 | 93 | 244 |
+| 360d | 2026-01-03 | 29 | 468 | 137 | 95 | 140 | 471 |
+| last720d | 2025-01-08 | 60 | 978 | 148 | 229 | 196 | 982 |
 
 ## Release assets
 
@@ -86,6 +86,21 @@ Lowest-scoring checks:
 | [grype_0.124.0_linux_s390x.tar.gz](https://github.com/anchore/grype/releases/download/v0.124.0/grype_0.124.0_linux_s390x.tar.gz) | 30.4 MiB | `native/unknown` |
 | [grype_0.124.0_windows_amd64.zip](https://github.com/anchore/grype/releases/download/v0.124.0/grype_0.124.0_windows_amd64.zip) | 30.5 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **93** distros on [repology.org](https://repology.org/project/grype). **16** are ✅ on the latest upstream release, **61** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.122.1` | ⚠️ outdated |
+| Debian 14 | `0.122.1` | ⚠️ outdated |
+| Homebrew | `0.124.0` | ✅ latest |
+| Fedora rawhide | `0.120.0` | ⚠️ outdated |
+| Nix unstable | `0.123.0` | ⚠️ outdated |
+| Void | `0.109.1` | ⚠️ outdated |
+| Alpine edge | `0.122.1` | ⚠️ outdated |
+| openSUSE Tumbleweed | `0.124.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for grype lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `grype` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -95,4 +110,4 @@ Install metadata for grype lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:11:13Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:36:52Z._
