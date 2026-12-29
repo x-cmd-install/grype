@@ -1,3 +1,12 @@
+- repo: scoop
+  subrepo: main
+  binname: grype
+  visiblename: grype
+  version: 0.124.0
+  origversion: null
+  status: newest
+  licenses:
+    - Apache-2.0
 - repo: alpine_3_18
   subrepo: community
   srcname: grype
@@ -623,19 +632,6 @@
     - juan.mendezr@proton.me
   categories:
     - devel
-- repo: liguros_stable
-  srcname: app-containers/grype
-  visiblename: app-containers/grype
-  version: 0.86.1
-  origversion: null
-  status: outdated
-  summary: A vulnerability scanner for container images and filesystems
-  maintainers:
-    - williamh@gentoo.org
-  licenses:
-    - Apache-2.0
-  categories:
-    - app-containers
 - repo: fedora_43
   subrepo: updates
   srcname: grype
@@ -838,6 +834,19 @@
   version: 0.59.1
   origversion: null
   status: legacy
+  summary: A vulnerability scanner for container images and filesystems
+  maintainers:
+    - williamh@gentoo.org
+  licenses:
+    - Apache-2.0
+  categories:
+    - app-containers
+- repo: liguros_stable
+  srcname: app-containers/grype
+  visiblename: app-containers/grype
+  version: 0.86.1
+  origversion: null
+  status: outdated
   summary: A vulnerability scanner for container images and filesystems
   maintainers:
     - williamh@gentoo.org
@@ -1117,15 +1126,6 @@
     - juan.mendezr@proton.me
   categories:
     - devel
-- repo: scoop
-  subrepo: main
-  binname: grype
-  visiblename: grype
-  version: 0.124.0
-  origversion: null
-  status: newest
-  licenses:
-    - Apache-2.0
 - repo: slackbuilds
   srcname: development/grype
   visiblename: development/grype
