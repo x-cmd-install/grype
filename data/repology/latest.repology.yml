@@ -1,10 +1,22 @@
-- repo: scoop
-  subrepo: main
+- repo: blackarch
+  srcname: grype
+  binname: grype
+  visiblename: grype
+  version: 0.33.1
+  origversion: 1:0.33.1-1
+  status: outdated
+  summary: A vulnerability scanner for container images and filesystems.
+  licenses:
+    - Apache
+- repo: chimera
+  subrepo: user
+  srcname: grype
   binname: grype
   visiblename: grype
   version: 0.124.0
-  origversion: null
+  origversion: 0.124.0-r0
   status: newest
+  summary: Vulnerability scanner for container images and filesystems
   licenses:
     - Apache-2.0
 - repo: alpine_3_18
@@ -460,6 +472,19 @@
   summary: Fish completions for grype
   maintainers:
     - michal@polanski.me
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_24_05
+  srcname: grype
+  visiblename: grype
+  version: 0.77.4
+  origversion: null
+  status: outdated
+  summary: Vulnerability scanner for container images and filesystems
+  maintainers:
+    - mail@fabian-affolter.ch
+    - hello+nixpkgs@j-k.io
+    - supra4keanu@hotmail.com
   licenses:
     - Apache-2.0
 - repo: alpine_edge
@@ -527,27 +552,6 @@
   summary: A vulnerability scanner for container images and filesystems.
   maintainers:
     - staticnoise@aur
-  licenses:
-    - Apache-2.0
-- repo: blackarch
-  srcname: grype
-  binname: grype
-  visiblename: grype
-  version: 0.33.1
-  origversion: 1:0.33.1-1
-  status: outdated
-  summary: A vulnerability scanner for container images and filesystems.
-  licenses:
-    - Apache
-- repo: chimera
-  subrepo: user
-  srcname: grype
-  binname: grype
-  visiblename: grype
-  version: 0.124.0
-  origversion: 0.124.0-r0
-  status: newest
-  summary: Vulnerability scanner for container images and filesystems
   licenses:
     - Apache-2.0
 - repo: chimera
@@ -1002,19 +1006,6 @@
   summary: Vulnerability scanner for container images, filesystems, and SBOMs (mingw-w64)
   licenses:
     - spdx:Apache-2.0
-- repo: nix_stable_24_05
-  srcname: grype
-  visiblename: grype
-  version: 0.77.4
-  origversion: null
-  status: outdated
-  summary: Vulnerability scanner for container images and filesystems
-  maintainers:
-    - mail@fabian-affolter.ch
-    - hello+nixpkgs@j-k.io
-    - supra4keanu@hotmail.com
-  licenses:
-    - Apache-2.0
 - repo: nix_stable_24_11
   srcname: grype
   visiblename: grype
@@ -1083,9 +1074,9 @@
 - repo: nix_unstable
   srcname: grype
   visiblename: grype
-  version: 0.123.0
+  version: 0.124.0
   origversion: null
-  status: outdated
+  status: newest
   summary: Vulnerability scanner for container images and filesystems
   maintainers:
     - mail@fabian-affolter.ch
@@ -1126,6 +1117,15 @@
     - juan.mendezr@proton.me
   categories:
     - devel
+- repo: scoop
+  subrepo: main
+  binname: grype
+  visiblename: grype
+  version: 0.124.0
+  origversion: null
+  status: newest
+  licenses:
+    - Apache-2.0
 - repo: slackbuilds
   srcname: development/grype
   visiblename: development/grype
